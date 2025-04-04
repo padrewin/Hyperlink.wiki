@@ -26,8 +26,8 @@ Hyperlink is a lightweight macOS application that lives in your menubar. When a 
 
 # ⚙️ How to install
 > [!WARNING]
-> First thing first, worth mentioning that the app will be blocked by Apple's GateKeeper because the app isn't signed off and verified by Apple. This app isn't such a "great" thing that worth investing into Apple's $99.99 developer certificate.
-If you’re unsure whether the app is free of malware, you can always [**review the source code**](https://github.com/padrewin/Hyperlink) yourself — it’s fully open-source. Feel free to verify it manually or ask GPT to help you analyze it.
+> First thing first, worth mentioning that the app will be blocked by Apple's GateKeeper because the app isn't signed off and verified by Apple. This app isn't such a "great" thing that worth investing into Apple's $99.99 developer certificate.<br>
+> - If you’re unsure whether the app is free of malware, you can always [**review the source code**](https://github.com/padrewin/Hyperlink) yourself — it’s fully open-source. Feel free to verify it manually or ask GPT to help you analyze it.
 
 1. Download the latest release of Hyperlink from [GitHub](https://github.com/padrewin/Hyperlink/releases).
 2. Head into your `~/Downloads` folder and locate **Hyperlink.dmg** file.

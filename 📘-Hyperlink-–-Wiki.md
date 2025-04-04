@@ -48,4 +48,5 @@ If you're uncertain of the app's free of malware position, you can always [check
 - Clicking on the "Download" update button, it will redirect you to the GitHub latests releases and from there you have to repeat the above steps from [**How to install**](https://github.com/padrewin/Hyperlink/wiki/%F0%9F%93%98-Hyperlink-%E2%80%93-Wiki#%EF%B8%8F-how-to-install).<br>
 - If I'm seeing even a small user-base using this app, will surely try to invest more time in this app, maybe get it signed off by Apple as well.<br>
 > [!NOTE]
-> Will always remain free of charge, no matter the production cost or processes. I'm an open-source human. But of course if you want you can always support me through the GitHub's [sponsorship](https://github.com/sponsors/padrewin) page.
+> **This app will always remain free of charge**, no matter the production cost or processes. I'm an open-source human.<br>
+> But of course if you want, you can always support me through the GitHub's [sponsorship](https://github.com/sponsors/padrewin) page.

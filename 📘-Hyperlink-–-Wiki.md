@@ -22,3 +22,21 @@ Hyperlink is a lightweight macOS application that lives in your menubar. When a 
 	•	🎨 Dark & Light Mode: Respects your system appearance.
 	•	💾 Persistent Settings: Your preferences are saved between sessions.
 	•	⚠️ Arc Browser Warning: Special message appears if Arc is selected (due to potential conflicts with Arc’s clipboard behavior).
+
+
+# ⚙️ How to install
+### First thing first, worth mentioning that the app will be blocked by Apple's GateKeeper because the app isn't signed off and verified by Apple. This app isn't such a "great" thing that worth investing into Apple's $99.99 developer certificate.
+If you're uncertain of the app's free of malware position, you can always [check the code](https://github.com/padrewin/Hyperlink) since it's open-source and verify yourself, or ask GPT.
+
+1. Download the latest release of Hyperlink from [GitHub](https://github.com/padrewin/Hyperlink/releases).
+2. Head into your `~/Downloads` folder and locate **Hyperlink.dmg** file.
+3. Double click the file and a popup window will appear.
+   - Drag and drop the Hyperlink.app to the Applications folder:
+![CleanShot 2025-04-04 at 12 37 13@2x](https://github.com/user-attachments/assets/041423b8-47dd-43bf-aee5-b11e9919f90e)
+4. Once the application was moved into the aforementioned folder, head into the folder and double click Hyperlink.app.
+5. A popup will appear mentioning that Apple could not verify "Hyperlink.app".
+![CleanShot 2025-04-04 at 12 41 28@2x](https://github.com/user-attachments/assets/3a5a8ff7-f144-4690-85d3-25823e31281d)
+6. Click "Done" and head into Settings -> Privacy and Security scroll down and click on "Open Anyway".
+![CleanShot 2025-04-04 at 12 43 06@2x](https://github.com/user-attachments/assets/89472f76-c1d4-44f2-94b4-294ef25da572)
+7. Done! You're in!
+![CleanShot 2025-04-04 at 12 44 28@2x](https://github.com/user-attachments/assets/18be2249-e11c-459c-8836-c497100590f1)

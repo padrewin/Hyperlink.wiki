@@ -6,7 +6,7 @@ Welcome to the official wiki for Hyperlink, a macOS menubar app designed to copy
 
 # 🧠 What is Hyperlink?
 
-Hyperlink is a lightweight macOS application that lives in your menubar. When a supported browser is in focus, pressing Shift + Cmd + C will copy the current tab’s URL to your clipboard. No more digging through tabs or menus — just one shortcut and you’re done.
+Hyperlink is a lightweight macOS application that lives in your menubar. When a supported browser is in focus, pressing `⇧⌘C` or any other shortcut you have recorded, will copy the current tab’s URL to your clipboard. No more digging through tabs or menus — just one shortcut and you’re done.
 
 
 ***
@@ -14,7 +14,7 @@ Hyperlink is a lightweight macOS application that lives in your menubar. When a 
 
 # ✨ Key Features
 
-	•	📎 Quick URL Copy: Copies the active browser tab’s URL using Shift + Cmd + C.
+	•	📎 Quick URL Copy: Copies the active browser tab’s URL using ⇧⌘C.
 	•	🌐 Browser Support Selection: Choose which browsers the app should monitor.
 	•	🛠 Launch on Login: Optionally start Hyperlink automatically when your Mac boots.
 	•	🧠 Smart Behavior: Does nothing if the browser is minimized.

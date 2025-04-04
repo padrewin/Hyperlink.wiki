@@ -25,8 +25,9 @@ Hyperlink is a lightweight macOS application that lives in your menubar. When a 
 
 
 # ⚙️ How to install
-### First thing first, worth mentioning that the app will be blocked by Apple's GateKeeper because the app isn't signed off and verified by Apple. This app isn't such a "great" thing that worth investing into Apple's $99.99 developer certificate.
-If you're uncertain of the app's free of malware position, you can always [check the code](https://github.com/padrewin/Hyperlink) since it's open-source and verify yourself, or ask GPT.
+> [!NOTE]
+> First thing first, worth mentioning that the app will be blocked by Apple's GateKeeper because the app isn't signed off and verified by Apple. This app isn't such a "great" thing that worth investing into Apple's $99.99 developer certificate.
+If you're uncertain of the app's free of malware position, you can always [check the code](https://github.com/padrewin/Hyperlink) since it's open-source and verify it by yourself, or ask GPT.
 
 1. Download the latest release of Hyperlink from [GitHub](https://github.com/padrewin/Hyperlink/releases).
 2. Head into your `~/Downloads` folder and locate **Hyperlink.dmg** file.
@@ -42,8 +43,9 @@ If you're uncertain of the app's free of malware position, you can always [check
 ![CleanShot 2025-04-04 at 12 44 28@2x](https://github.com/user-attachments/assets/18be2249-e11c-459c-8836-c497100590f1)
 
 # 🆙 What about updating the app?
-Well, given the fact that this is my first ever made macOS app, I'm fairly new into this world and my knowledge is somewhere under the sea level.<br>
-If there is a new update version of this app, you have the "Check for Update" button inside the app which will check for a new version in this GitHub's repo releases.<br>
-Clicking on the "Download" update button, it will redirect you to the GitHub latests releases and from there you have to repeat the above steps from How to Download.<br>
-If I'm seeing even a small user-base using this app, will surely try to invest more time in this app, maybe get it signed off by Apple as well.<br>
-PS: will always remain free, no matter the production cost or processes. I'm an open-source human. But of course if you want you can always support me through the GitHub's [sponsorship](https://github.com/sponsors/padrewin) page.
+- Well, given the fact that this is my first ever made macOS app, I'm fairly new into this world and my knowledge is somewhere under the sea level.<br>
+- If there is a new update version of this app, you have the "Check for Update" button inside the app which will check for a new version in this GitHub's repo releases.<br>
+- Clicking on the "Download" update button, it will redirect you to the GitHub latests releases and from there you have to repeat the above steps from [**How to install**](https://github.com/padrewin/Hyperlink/wiki/%F0%9F%93%98-Hyperlink-%E2%80%93-Wiki#%EF%B8%8F-how-to-install).<br>
+- If I'm seeing even a small user-base using this app, will surely try to invest more time in this app, maybe get it signed off by Apple as well.<br>
+> [!NOTE]
+> Will always remain free of charge, no matter the production cost or processes. I'm an open-source human. But of course if you want you can always support me through the GitHub's [sponsorship](https://github.com/sponsors/padrewin) page.

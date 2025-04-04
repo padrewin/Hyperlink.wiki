@@ -40,3 +40,10 @@ If you're uncertain of the app's free of malware position, you can always [check
 ![CleanShot 2025-04-04 at 12 43 06@2x](https://github.com/user-attachments/assets/89472f76-c1d4-44f2-94b4-294ef25da572)
 7. Done! You're in!
 ![CleanShot 2025-04-04 at 12 44 28@2x](https://github.com/user-attachments/assets/18be2249-e11c-459c-8836-c497100590f1)
+
+# 🆙 What about updating the app?
+Well, given the fact that this is my first ever made macOS app, I'm fairly new into this world and my knowledge is somewhere under the sea level.<br>
+If there is a new update version of this app, you have the "Check for Update" button inside the app which will check for a new version in this GitHub's repo releases.<br>
+Clicking on the "Download" update button, it will redirect you to the GitHub latests releases and from there you have to repeat the above steps from How to Download.<br>
+If I'm seeing even a small user-base using this app, will surely try to invest more time in this app, maybe get it signed off by Apple as well.<br>
+PS: will always remain free, no matter the production cost or processes. I'm an open-source human. But of course if you want you can always support me through the GitHub's [sponsorship](https://github.com/sponsors/padrewin) page.
